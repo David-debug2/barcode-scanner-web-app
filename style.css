@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #0f172a;
+  color: #e5e7eb;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+  background: #020617;
+  border-bottom: 1px solid #1f2937;
+}
+
+header h1 {
+  font-size: 1.2rem;
+}
+
+main {
+  padding: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #020617;
+  border-radius: 0.75rem;
+  border: 1px solid #1f2937;
+}
+
+section h2 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: #93c5fd;
+}
+
+/* Video / scanner area */
+#video-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  border: 1px solid #1f2937;
+  background: #020617;
+}
+
+#video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Overlay for scan area */
+#scan-area-overlay {
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  width: 80%;
+  height: 60%;
+  border: 2px dashed #38bdf8;
+  border-radius: 0.5rem;
+  pointer-events: none;
+}
+
+#scan-status {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+#scan-result {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+}
+
+#barcode-value {
+  color: #fbbf24;
+}
+
+/* Controls */
+#product-info {
+  margin-bottom: 0.75rem;
+}
+
+#product-info label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+  color: #9ca3af;
+}
+
+#product-info input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #1f2937;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+#product-info input:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+#buttons-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+#buttons-row button {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+#stock-in-btn {
+  background: #22c55e;
+  color: #022c22;
+}
+
+#stock-out-btn {
+  background: #f97316;
+  color: #1f2937;
+}
+
+#buttons-row button:active {
+  transform: scale(0.98);
+}
+
+#stock-display {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #fbbf24;
+}
+
+#dashboard-section {
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.dashboard-card {
+  flex: 1;
+  background: #0f172a;
+  border: 1px solid #1f2937;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+}
+
+.dashboard-card.wide {
+  flex: 100%;
+}
+
+.dashboard-card .label {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.dashboard-card .value {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 0.25rem;
+  color: #fbbf24;
+}
+
+/* Logs */
+#logs-list {
+  list-style: none;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+#logs-list li {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid #111827;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.log-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.log-barcode {
+  color: #fbbf24;
+}
+
+.log-action.in {
+  color: #22c55e;
+}
+
+.log-action.out {
+  color: #f97316;
+}
+
+.log-timestamp {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
